@@ -281,6 +281,20 @@
         "Descriptor": "CN/descriptors/CN_14101351.json.gz",
         "DescriptorSha256": "09abd522051f255d77ba2080e7cbff7bfd5c0ba08b2fa8da2378285e30caf8e8",
         "PublishedAt": "2026-10-23T14:48:20.236636Z"
+      },
+      {
+        "Revision": 14251465,
+        "GameVersion": "2026.11.03.0000.0000",
+        "Parent": 14101351,
+        "Algo": 2,
+        "Status": "auto",
+        "Missing": 0,
+        "Reporters": 5,
+        "Table": "CN/tables/CN_14251465.json",
+        "TableSha256": "79b5807a70dc32e9f9ccaba600411f58ceb1400009489440473d7efba0bce4cb",
+        "Descriptor": "CN/descriptors/CN_14251465.json.gz",
+        "DescriptorSha256": "8f51d517119b3e263a4ab2dbe76ead4081f83e458d4629b2ae471d9b7435daf4",
+        "PublishedAt": "2026-11-10T13:56:40.5623785Z"
       }
     ]
   }
