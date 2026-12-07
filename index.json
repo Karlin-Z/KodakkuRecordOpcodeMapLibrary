@@ -241,6 +241,20 @@
         "PublishedAt": "2026-10-23T13:49:23.6707759Z"
       },
       {
+        "Revision": 13551389,
+        "GameVersion": "",
+        "Parent": 13474484,
+        "Algo": 2,
+        "Status": "auto",
+        "Missing": 62,
+        "Reporters": 0,
+        "Table": "CN/tables/CN_13551389.json",
+        "TableSha256": "3a21a7db19594e42ff6b45eb5042ab8d49453330b993d2244cf67b20887c284d",
+        "Descriptor": "",
+        "DescriptorSha256": "",
+        "PublishedAt": "2026-12-07T11:49:29.167Z"
+      },
+      {
         "Revision": 13592067,
         "GameVersion": "2026.06.18.0000.0000",
         "Parent": 13474484,
