@@ -3,6 +3,48 @@
   "Regions": {
     "CN": [
       {
+        "Revision": 10822945,
+        "GameVersion": "2024.09.17.0000.0000",
+        "Parent": 0,
+        "Algo": 2,
+        "Status": "auto",
+        "Missing": 0,
+        "Reporters": 0,
+        "Table": "CN/tables/CN_10822945.json",
+        "TableSha256": "72459dcda56915484a8409ba22165b2597492a238ec17891aa8f9f28db4a25ea",
+        "Descriptor": "CN/descriptors/CN_10822945.json.gz",
+        "DescriptorSha256": "4a47d0324bdc41a802cb42c31cbf8115d3ae9ccc565875e8e82ef0818e17cb91",
+        "PublishedAt": "2026-12-26T12:10:52.3846064Z"
+      },
+      {
+        "Revision": 10920994,
+        "GameVersion": "2024.10.10.0000.0000",
+        "Parent": 10822945,
+        "Algo": 2,
+        "Status": "auto",
+        "Missing": 0,
+        "Reporters": 0,
+        "Table": "CN/tables/CN_10920994.json",
+        "TableSha256": "9f9ee43e0e6c3ec4f392e57036b0171b40e70daa73e690f947cfc7758abbe726",
+        "Descriptor": "CN/descriptors/CN_10920994.json.gz",
+        "DescriptorSha256": "c153fae11c4e33785296fe6539d92144d7e0f5ea644f83ec6406b944e148e05f",
+        "PublishedAt": "2026-12-26T12:10:52.3846064Z"
+      },
+      {
+        "Revision": 11004193,
+        "GameVersion": "2024.11.01.0000.0000",
+        "Parent": 10920994,
+        "Algo": 2,
+        "Status": "auto",
+        "Missing": 0,
+        "Reporters": 0,
+        "Table": "CN/tables/CN_11004193.json",
+        "TableSha256": "c55bd317e506e0a01fc85d7ab2315a82ba7d3e9ffcc54c8c054777e493da5228",
+        "Descriptor": "CN/descriptors/CN_11004193.json.gz",
+        "DescriptorSha256": "472a1d595e27635b4119964dde588ef9bedaa6da90ce0ba51829ae676ceace60",
+        "PublishedAt": "2026-12-26T12:10:52.3846064Z"
+      },
+      {
         "Revision": 11384240,
         "GameVersion": "2025.02.13.0000.0000",
         "Parent": 0,
@@ -15,6 +57,20 @@
         "Descriptor": "CN/descriptors/CN_11384240.json.gz",
         "DescriptorSha256": "ddc748e7e8b0834045ec84ee27f48b04b33bda3b15875fb8f1712de7e9bc03a5",
         "PublishedAt": "2026-10-23T13:49:23.4840029Z"
+      },
+      {
+        "Revision": 11467648,
+        "GameVersion": "2025.03.03.0000.0000",
+        "Parent": 11384240,
+        "Algo": 2,
+        "Status": "auto",
+        "Missing": 0,
+        "Reporters": 0,
+        "Table": "CN/tables/CN_11467648.json",
+        "TableSha256": "51c23970fe8d8c7c533bfced257894896703bdcdab631d41c399bf8443692ec9",
+        "Descriptor": "CN/descriptors/CN_11467648.json.gz",
+        "DescriptorSha256": "f5ac9a61f6336aa8be4946003846af5cef8101ed2ef2e98e49035a84dcb1f690",
+        "PublishedAt": "2026-12-26T21:01:59.5973271Z"
       },
       {
         "Revision": 11646691,
@@ -246,13 +302,13 @@
         "Parent": 13474484,
         "Algo": 2,
         "Status": "auto",
-        "Missing": 33,
+        "Missing": 0,
         "Reporters": 0,
         "Table": "CN/tables/CN_13551389.json",
-        "TableSha256": "e8f69878c361e985e62ed1cf220acf0235a33c7a3cb00a6180418f6df53467c9",
-        "Descriptor": "",
-        "DescriptorSha256": "",
-        "PublishedAt": "2026-12-13T13:21:50.349Z"
+        "TableSha256": "365d43693067d200565da00dd543d3e2a1dcf09007631c8b4d147f749aad4410",
+        "Descriptor": "CN/descriptors/CN_13551389.json.gz",
+        "DescriptorSha256": "bd8e7377210d47528a16a2e9b9975af68ae55f7ff93e951e31c4c392edb53b16",
+        "PublishedAt": "2026-12-26T12:19:53.7944687Z"
       },
       {
         "Revision": 13592067,
@@ -274,13 +330,41 @@
         "Parent": 13592067,
         "Algo": 2,
         "Status": "auto",
-        "Missing": 35,
+        "Missing": 0,
         "Reporters": 0,
         "Table": "CN/tables/CN_13733124.json",
-        "TableSha256": "3ee9a0f3128f90b2594483a60ceec5914a1f8ce76827dd858e69259306bf73d7",
-        "Descriptor": "",
-        "DescriptorSha256": "",
-        "PublishedAt": "2026-12-13T13:21:50.349Z"
+        "TableSha256": "dbe4e54366d5c34ed7cc8ffbf9d85e84bef5e3b8066561d558877ba88a977058",
+        "Descriptor": "CN/descriptors/CN_13733124.json.gz",
+        "DescriptorSha256": "0fe2a2694b23ee901ffa606fd93a4267243a1acf3734e2eed4a4b378ba5efd86",
+        "PublishedAt": "2026-12-26T20:44:43.805504Z"
+      },
+      {
+        "Revision": 13820805,
+        "GameVersion": "2026.08.05.0000.0000",
+        "Parent": 13733124,
+        "Algo": 2,
+        "Status": "auto",
+        "Missing": 0,
+        "Reporters": 0,
+        "Table": "CN/tables/CN_13820805.json",
+        "TableSha256": "d6def472172a413c6c53612033a6a5703eb1f2b6655533f4f9e7072d859ce56e",
+        "Descriptor": "CN/descriptors/CN_13820805.json.gz",
+        "DescriptorSha256": "c016b2298d21a25f638e8c3a5289cdbf5cf720fc11594ad1689606aebe57a40e",
+        "PublishedAt": "2026-12-26T12:19:53.8001905Z"
+      },
+      {
+        "Revision": 13942293,
+        "GameVersion": "2026.09.01.0000.0000",
+        "Parent": 13820805,
+        "Algo": 2,
+        "Status": "auto",
+        "Missing": 0,
+        "Reporters": 0,
+        "Table": "CN/tables/CN_13942293.json",
+        "TableSha256": "ebdec101d29d9d84a1d66eaa475be7db2bcef65fbfda330ac7581c4ea6d8ebbc",
+        "Descriptor": "CN/descriptors/CN_13942293.json.gz",
+        "DescriptorSha256": "3e8b68fc85dfc0ee37efd4cb2e801a1e3013b3c658dfb31aa329acc5c947ab00",
+        "PublishedAt": "2026-12-26T12:19:53.8043795Z"
       },
       {
         "Revision": 14006085,
